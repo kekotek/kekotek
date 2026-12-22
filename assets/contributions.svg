@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="928" height="230" viewBox="0 0 928 230" role="img" aria-labelledby="title description">
-<title id="title">501 contribuciones en 2026</title>
-<desc id="description">Calendario de contribuciones de kekotek. Cada cuadrado corresponde a un día; el verde indica su actividad. Actualizado el 21 dic 2026. Los días futuros no tienen datos.</desc>
+<title id="title">537 contribuciones en 2026</title>
+<desc id="description">Calendario de contribuciones de kekotek. Cada cuadrado corresponde a un día; el verde indica su actividad. Actualizado el 22 dic 2026. Los días futuros no tienen datos.</desc>
 <style>
 svg{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
 .bg{fill:#0d1117;stroke:#30363d}.heading{fill:#f0f6fc;font-size:18px;font-weight:600}.label{fill:#8b949e;font-size:11px}.footer{fill:#8b949e;font-size:10px}
@@ -8,7 +8,7 @@ svg{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans
 @media(prefers-color-scheme:light){.bg{fill:#ffffff;stroke:#d0d7de}.heading{fill:#1f2328}.label,.footer{fill:#656d76}.day{stroke:#1f232808}.l0,.future{fill:#ebedf0}.l1{fill:#9be9a8}.l2{fill:#40c463}.l3{fill:#30a14e}.l4{fill:#216e39}}
 </style>
 <rect class="bg" x=".5" y=".5" width="927" height="229" rx="9"/>
-<text class="heading" x="24" y="33">501 contribuciones en 2026</text>
+<text class="heading" x="24" y="33">537 contribuciones en 2026</text>
 <text class="label" x="58" y="62">Ene</text>
 <text class="label" x="138" y="62">Feb</text>
 <text class="label" x="202" y="62">Mar</text>
@@ -28,21 +28,21 @@ svg{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans
 <rect class="day l0" x="58" y="156" width="12" height="12" rx="2"><title>2026-01-02: 0 contribuciones</title></rect>
 <rect class="day l0" x="58" y="172" width="12" height="12" rx="2"><title>2026-01-03: 0 contribuciones</title></rect>
 <rect class="day l0" x="74" y="76" width="12" height="12" rx="2"><title>2026-01-04: 0 contribuciones</title></rect>
-<rect class="day l2" x="74" y="92" width="12" height="12" rx="2"><title>2026-01-05: 5 contribuciones</title></rect>
-<rect class="day l2" x="74" y="108" width="12" height="12" rx="2"><title>2026-01-06: 5 contribuciones</title></rect>
-<rect class="day l3" x="74" y="124" width="12" height="12" rx="2"><title>2026-01-07: 7 contribuciones</title></rect>
-<rect class="day l2" x="74" y="140" width="12" height="12" rx="2"><title>2026-01-08: 5 contribuciones</title></rect>
+<rect class="day l1" x="74" y="92" width="12" height="12" rx="2"><title>2026-01-05: 5 contribuciones</title></rect>
+<rect class="day l1" x="74" y="108" width="12" height="12" rx="2"><title>2026-01-06: 5 contribuciones</title></rect>
+<rect class="day l1" x="74" y="124" width="12" height="12" rx="2"><title>2026-01-07: 7 contribuciones</title></rect>
+<rect class="day l1" x="74" y="140" width="12" height="12" rx="2"><title>2026-01-08: 5 contribuciones</title></rect>
 <rect class="day l0" x="74" y="156" width="12" height="12" rx="2"><title>2026-01-09: 0 contribuciones</title></rect>
-<rect class="day l4" x="74" y="172" width="12" height="12" rx="2"><title>2026-01-10: 11 contribuciones</title></rect>
+<rect class="day l2" x="74" y="172" width="12" height="12" rx="2"><title>2026-01-10: 11 contribuciones</title></rect>
 <rect class="day l1" x="90" y="76" width="12" height="12" rx="2"><title>2026-01-11: 2 contribuciones</title></rect>
 <rect class="day l1" x="90" y="92" width="12" height="12" rx="2"><title>2026-01-12: 1 contribución</title></rect>
 <rect class="day l1" x="90" y="108" width="12" height="12" rx="2"><title>2026-01-13: 1 contribución</title></rect>
 <rect class="day l1" x="90" y="124" width="12" height="12" rx="2"><title>2026-01-14: 3 contribuciones</title></rect>
-<rect class="day l2" x="90" y="140" width="12" height="12" rx="2"><title>2026-01-15: 6 contribuciones</title></rect>
+<rect class="day l1" x="90" y="140" width="12" height="12" rx="2"><title>2026-01-15: 6 contribuciones</title></rect>
 <rect class="day l1" x="90" y="156" width="12" height="12" rx="2"><title>2026-01-16: 1 contribución</title></rect>
 <rect class="day l0" x="90" y="172" width="12" height="12" rx="2"><title>2026-01-17: 0 contribuciones</title></rect>
 <rect class="day l0" x="106" y="76" width="12" height="12" rx="2"><title>2026-01-18: 0 contribuciones</title></rect>
-<rect class="day l4" x="106" y="92" width="12" height="12" rx="2"><title>2026-01-19: 10 contribuciones</title></rect>
+<rect class="day l2" x="106" y="92" width="12" height="12" rx="2"><title>2026-01-19: 10 contribuciones</title></rect>
 <rect class="day l0" x="106" y="108" width="12" height="12" rx="2"><title>2026-01-20: 0 contribuciones</title></rect>
 <rect class="day l0" x="106" y="124" width="12" height="12" rx="2"><title>2026-01-21: 0 contribuciones</title></rect>
 <rect class="day l0" x="106" y="140" width="12" height="12" rx="2"><title>2026-01-22: 0 contribuciones</title></rect>
@@ -50,7 +50,7 @@ svg{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans
 <rect class="day l0" x="106" y="172" width="12" height="12" rx="2"><title>2026-01-24: 0 contribuciones</title></rect>
 <rect class="day l0" x="122" y="76" width="12" height="12" rx="2"><title>2026-01-25: 0 contribuciones</title></rect>
 <rect class="day l0" x="122" y="92" width="12" height="12" rx="2"><title>2026-01-26: 0 contribuciones</title></rect>
-<rect class="day l2" x="122" y="108" width="12" height="12" rx="2"><title>2026-01-27: 4 contribuciones</title></rect>
+<rect class="day l1" x="122" y="108" width="12" height="12" rx="2"><title>2026-01-27: 4 contribuciones</title></rect>
 <rect class="day l1" x="122" y="124" width="12" height="12" rx="2"><title>2026-01-28: 2 contribuciones</title></rect>
 <rect class="day l0" x="122" y="140" width="12" height="12" rx="2"><title>2026-01-29: 0 contribuciones</title></rect>
 <rect class="day l1" x="122" y="156" width="12" height="12" rx="2"><title>2026-01-30: 1 contribución</title></rect>
@@ -86,7 +86,7 @@ svg{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans
 <rect class="day l0" x="202" y="76" width="12" height="12" rx="2"><title>2026-03-01: 0 contribuciones</title></rect>
 <rect class="day l1" x="202" y="92" width="12" height="12" rx="2"><title>2026-03-02: 2 contribuciones</title></rect>
 <rect class="day l0" x="202" y="108" width="12" height="12" rx="2"><title>2026-03-03: 0 contribuciones</title></rect>
-<rect class="day l2" x="202" y="124" width="12" height="12" rx="2"><title>2026-03-04: 5 contribuciones</title></rect>
+<rect class="day l1" x="202" y="124" width="12" height="12" rx="2"><title>2026-03-04: 5 contribuciones</title></rect>
 <rect class="day l0" x="202" y="140" width="12" height="12" rx="2"><title>2026-03-05: 0 contribuciones</title></rect>
 <rect class="day l0" x="202" y="156" width="12" height="12" rx="2"><title>2026-03-06: 0 contribuciones</title></rect>
 <rect class="day l0" x="202" y="172" width="12" height="12" rx="2"><title>2026-03-07: 0 contribuciones</title></rect>
@@ -121,12 +121,12 @@ svg{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans
 <rect class="day l0" x="282" y="76" width="12" height="12" rx="2"><title>2026-04-05: 0 contribuciones</title></rect>
 <rect class="day l1" x="282" y="92" width="12" height="12" rx="2"><title>2026-04-06: 2 contribuciones</title></rect>
 <rect class="day l0" x="282" y="108" width="12" height="12" rx="2"><title>2026-04-07: 0 contribuciones</title></rect>
-<rect class="day l2" x="282" y="124" width="12" height="12" rx="2"><title>2026-04-08: 4 contribuciones</title></rect>
+<rect class="day l1" x="282" y="124" width="12" height="12" rx="2"><title>2026-04-08: 4 contribuciones</title></rect>
 <rect class="day l1" x="282" y="140" width="12" height="12" rx="2"><title>2026-04-09: 1 contribución</title></rect>
-<rect class="day l2" x="282" y="156" width="12" height="12" rx="2"><title>2026-04-10: 4 contribuciones</title></rect>
+<rect class="day l1" x="282" y="156" width="12" height="12" rx="2"><title>2026-04-10: 4 contribuciones</title></rect>
 <rect class="day l0" x="282" y="172" width="12" height="12" rx="2"><title>2026-04-11: 0 contribuciones</title></rect>
 <rect class="day l1" x="298" y="76" width="12" height="12" rx="2"><title>2026-04-12: 1 contribución</title></rect>
-<rect class="day l2" x="298" y="92" width="12" height="12" rx="2"><title>2026-04-13: 4 contribuciones</title></rect>
+<rect class="day l1" x="298" y="92" width="12" height="12" rx="2"><title>2026-04-13: 4 contribuciones</title></rect>
 <rect class="day l1" x="298" y="108" width="12" height="12" rx="2"><title>2026-04-14: 3 contribuciones</title></rect>
 <rect class="day l1" x="298" y="124" width="12" height="12" rx="2"><title>2026-04-15: 2 contribuciones</title></rect>
 <rect class="day l1" x="298" y="140" width="12" height="12" rx="2"><title>2026-04-16: 2 contribuciones</title></rect>
@@ -170,7 +170,7 @@ svg{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans
 <rect class="day l0" x="394" y="76" width="12" height="12" rx="2"><title>2026-05-24: 0 contribuciones</title></rect>
 <rect class="day l1" x="394" y="92" width="12" height="12" rx="2"><title>2026-05-25: 3 contribuciones</title></rect>
 <rect class="day l0" x="394" y="108" width="12" height="12" rx="2"><title>2026-05-26: 0 contribuciones</title></rect>
-<rect class="day l2" x="394" y="124" width="12" height="12" rx="2"><title>2026-05-27: 4 contribuciones</title></rect>
+<rect class="day l1" x="394" y="124" width="12" height="12" rx="2"><title>2026-05-27: 4 contribuciones</title></rect>
 <rect class="day l1" x="394" y="140" width="12" height="12" rx="2"><title>2026-05-28: 1 contribución</title></rect>
 <rect class="day l1" x="394" y="156" width="12" height="12" rx="2"><title>2026-05-29: 2 contribuciones</title></rect>
 <rect class="day l0" x="394" y="172" width="12" height="12" rx="2"><title>2026-05-30: 0 contribuciones</title></rect>
@@ -261,62 +261,62 @@ svg{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans
 <rect class="day l0" x="602" y="76" width="12" height="12" rx="2"><title>2026-08-23: 0 contribuciones</title></rect>
 <rect class="day l1" x="602" y="92" width="12" height="12" rx="2"><title>2026-08-24: 2 contribuciones</title></rect>
 <rect class="day l0" x="602" y="108" width="12" height="12" rx="2"><title>2026-08-25: 0 contribuciones</title></rect>
-<rect class="day l2" x="602" y="124" width="12" height="12" rx="2"><title>2026-08-26: 5 contribuciones</title></rect>
+<rect class="day l1" x="602" y="124" width="12" height="12" rx="2"><title>2026-08-26: 5 contribuciones</title></rect>
 <rect class="day l0" x="602" y="140" width="12" height="12" rx="2"><title>2026-08-27: 0 contribuciones</title></rect>
 <rect class="day l0" x="602" y="156" width="12" height="12" rx="2"><title>2026-08-28: 0 contribuciones</title></rect>
 <rect class="day l0" x="602" y="172" width="12" height="12" rx="2"><title>2026-08-29: 0 contribuciones</title></rect>
 <rect class="day l0" x="618" y="76" width="12" height="12" rx="2"><title>2026-08-30: 0 contribuciones</title></rect>
-<rect class="day l2" x="618" y="92" width="12" height="12" rx="2"><title>2026-08-31: 5 contribuciones</title></rect>
-<rect class="day l2" x="618" y="108" width="12" height="12" rx="2"><title>2026-09-01: 4 contribuciones</title></rect>
+<rect class="day l1" x="618" y="92" width="12" height="12" rx="2"><title>2026-08-31: 5 contribuciones</title></rect>
+<rect class="day l1" x="618" y="108" width="12" height="12" rx="2"><title>2026-09-01: 4 contribuciones</title></rect>
 <rect class="day l0" x="618" y="124" width="12" height="12" rx="2"><title>2026-09-02: 0 contribuciones</title></rect>
 <rect class="day l1" x="618" y="140" width="12" height="12" rx="2"><title>2026-09-03: 1 contribución</title></rect>
 <rect class="day l0" x="618" y="156" width="12" height="12" rx="2"><title>2026-09-04: 0 contribuciones</title></rect>
 <rect class="day l0" x="618" y="172" width="12" height="12" rx="2"><title>2026-09-05: 0 contribuciones</title></rect>
 <rect class="day l0" x="634" y="76" width="12" height="12" rx="2"><title>2026-09-06: 0 contribuciones</title></rect>
-<rect class="day l2" x="634" y="92" width="12" height="12" rx="2"><title>2026-09-07: 5 contribuciones</title></rect>
+<rect class="day l1" x="634" y="92" width="12" height="12" rx="2"><title>2026-09-07: 9 contribuciones</title></rect>
 <rect class="day l0" x="634" y="108" width="12" height="12" rx="2"><title>2026-09-08: 0 contribuciones</title></rect>
-<rect class="day l3" x="634" y="124" width="12" height="12" rx="2"><title>2026-09-09: 7 contribuciones</title></rect>
-<rect class="day l1" x="634" y="140" width="12" height="12" rx="2"><title>2026-09-10: 1 contribución</title></rect>
+<rect class="day l1" x="634" y="124" width="12" height="12" rx="2"><title>2026-09-09: 9 contribuciones</title></rect>
+<rect class="day l1" x="634" y="140" width="12" height="12" rx="2"><title>2026-09-10: 2 contribuciones</title></rect>
 <rect class="day l1" x="634" y="156" width="12" height="12" rx="2"><title>2026-09-11: 3 contribuciones</title></rect>
 <rect class="day l0" x="634" y="172" width="12" height="12" rx="2"><title>2026-09-12: 0 contribuciones</title></rect>
 <rect class="day l0" x="650" y="76" width="12" height="12" rx="2"><title>2026-09-13: 0 contribuciones</title></rect>
 <rect class="day l0" x="650" y="92" width="12" height="12" rx="2"><title>2026-09-14: 0 contribuciones</title></rect>
-<rect class="day l4" x="650" y="108" width="12" height="12" rx="2"><title>2026-09-15: 10 contribuciones</title></rect>
-<rect class="day l2" x="650" y="124" width="12" height="12" rx="2"><title>2026-09-16: 4 contribuciones</title></rect>
-<rect class="day l4" x="650" y="140" width="12" height="12" rx="2"><title>2026-09-17: 18 contribuciones</title></rect>
+<rect class="day l2" x="650" y="108" width="12" height="12" rx="2"><title>2026-09-15: 15 contribuciones</title></rect>
+<rect class="day l1" x="650" y="124" width="12" height="12" rx="2"><title>2026-09-16: 6 contribuciones</title></rect>
+<rect class="day l2" x="650" y="140" width="12" height="12" rx="2"><title>2026-09-17: 18 contribuciones</title></rect>
 <rect class="day l0" x="650" y="156" width="12" height="12" rx="2"><title>2026-09-18: 0 contribuciones</title></rect>
 <rect class="day l0" x="650" y="172" width="12" height="12" rx="2"><title>2026-09-19: 0 contribuciones</title></rect>
-<rect class="day l1" x="666" y="76" width="12" height="12" rx="2"><title>2026-09-20: 1 contribución</title></rect>
+<rect class="day l1" x="666" y="76" width="12" height="12" rx="2"><title>2026-09-20: 2 contribuciones</title></rect>
 <rect class="day l1" x="666" y="92" width="12" height="12" rx="2"><title>2026-09-21: 2 contribuciones</title></rect>
 <rect class="day l1" x="666" y="108" width="12" height="12" rx="2"><title>2026-09-22: 2 contribuciones</title></rect>
-<rect class="day l4" x="666" y="124" width="12" height="12" rx="2"><title>2026-09-23: 10 contribuciones</title></rect>
-<rect class="day l4" x="666" y="140" width="12" height="12" rx="2"><title>2026-09-24: 13 contribuciones</title></rect>
+<rect class="day l2" x="666" y="124" width="12" height="12" rx="2"><title>2026-09-23: 10 contribuciones</title></rect>
+<rect class="day l2" x="666" y="140" width="12" height="12" rx="2"><title>2026-09-24: 15 contribuciones</title></rect>
 <rect class="day l1" x="666" y="156" width="12" height="12" rx="2"><title>2026-09-25: 2 contribuciones</title></rect>
 <rect class="day l0" x="666" y="172" width="12" height="12" rx="2"><title>2026-09-26: 0 contribuciones</title></rect>
-<rect class="day l2" x="682" y="76" width="12" height="12" rx="2"><title>2026-09-27: 5 contribuciones</title></rect>
-<rect class="day l2" x="682" y="92" width="12" height="12" rx="2"><title>2026-09-28: 5 contribuciones</title></rect>
+<rect class="day l1" x="682" y="76" width="12" height="12" rx="2"><title>2026-09-27: 5 contribuciones</title></rect>
+<rect class="day l1" x="682" y="92" width="12" height="12" rx="2"><title>2026-09-28: 6 contribuciones</title></rect>
 <rect class="day l1" x="682" y="108" width="12" height="12" rx="2"><title>2026-09-29: 3 contribuciones</title></rect>
-<rect class="day l2" x="682" y="124" width="12" height="12" rx="2"><title>2026-09-30: 5 contribuciones</title></rect>
-<rect class="day l2" x="682" y="140" width="12" height="12" rx="2"><title>2026-10-01: 4 contribuciones</title></rect>
-<rect class="day l3" x="682" y="156" width="12" height="12" rx="2"><title>2026-10-02: 9 contribuciones</title></rect>
+<rect class="day l1" x="682" y="124" width="12" height="12" rx="2"><title>2026-09-30: 5 contribuciones</title></rect>
+<rect class="day l1" x="682" y="140" width="12" height="12" rx="2"><title>2026-10-01: 4 contribuciones</title></rect>
+<rect class="day l1" x="682" y="156" width="12" height="12" rx="2"><title>2026-10-02: 9 contribuciones</title></rect>
 <rect class="day l0" x="682" y="172" width="12" height="12" rx="2"><title>2026-10-03: 0 contribuciones</title></rect>
 <rect class="day l1" x="698" y="76" width="12" height="12" rx="2"><title>2026-10-04: 1 contribución</title></rect>
-<rect class="day l3" x="698" y="92" width="12" height="12" rx="2"><title>2026-10-05: 9 contribuciones</title></rect>
-<rect class="day l3" x="698" y="108" width="12" height="12" rx="2"><title>2026-10-06: 7 contribuciones</title></rect>
-<rect class="day l2" x="698" y="124" width="12" height="12" rx="2"><title>2026-10-07: 4 contribuciones</title></rect>
-<rect class="day l4" x="698" y="140" width="12" height="12" rx="2"><title>2026-10-08: 10 contribuciones</title></rect>
-<rect class="day l2" x="698" y="156" width="12" height="12" rx="2"><title>2026-10-09: 5 contribuciones</title></rect>
-<rect class="day l1" x="698" y="172" width="12" height="12" rx="2"><title>2026-10-10: 2 contribuciones</title></rect>
+<rect class="day l1" x="698" y="92" width="12" height="12" rx="2"><title>2026-10-05: 9 contribuciones</title></rect>
+<rect class="day l1" x="698" y="108" width="12" height="12" rx="2"><title>2026-10-06: 8 contribuciones</title></rect>
+<rect class="day l1" x="698" y="124" width="12" height="12" rx="2"><title>2026-10-07: 4 contribuciones</title></rect>
+<rect class="day l2" x="698" y="140" width="12" height="12" rx="2"><title>2026-10-08: 10 contribuciones</title></rect>
+<rect class="day l1" x="698" y="156" width="12" height="12" rx="2"><title>2026-10-09: 5 contribuciones</title></rect>
+<rect class="day l1" x="698" y="172" width="12" height="12" rx="2"><title>2026-10-10: 3 contribuciones</title></rect>
 <rect class="day l0" x="714" y="76" width="12" height="12" rx="2"><title>2026-10-11: 0 contribuciones</title></rect>
-<rect class="day l2" x="714" y="92" width="12" height="12" rx="2"><title>2026-10-12: 5 contribuciones</title></rect>
-<rect class="day l1" x="714" y="108" width="12" height="12" rx="2"><title>2026-10-13: 2 contribuciones</title></rect>
-<rect class="day l2" x="714" y="124" width="12" height="12" rx="2"><title>2026-10-14: 4 contribuciones</title></rect>
+<rect class="day l1" x="714" y="92" width="12" height="12" rx="2"><title>2026-10-12: 6 contribuciones</title></rect>
+<rect class="day l1" x="714" y="108" width="12" height="12" rx="2"><title>2026-10-13: 3 contribuciones</title></rect>
+<rect class="day l1" x="714" y="124" width="12" height="12" rx="2"><title>2026-10-14: 4 contribuciones</title></rect>
 <rect class="day l1" x="714" y="140" width="12" height="12" rx="2"><title>2026-10-15: 3 contribuciones</title></rect>
 <rect class="day l0" x="714" y="156" width="12" height="12" rx="2"><title>2026-10-16: 0 contribuciones</title></rect>
 <rect class="day l0" x="714" y="172" width="12" height="12" rx="2"><title>2026-10-17: 0 contribuciones</title></rect>
 <rect class="day l1" x="730" y="76" width="12" height="12" rx="2"><title>2026-10-18: 3 contribuciones</title></rect>
-<rect class="day l4" x="730" y="92" width="12" height="12" rx="2"><title>2026-10-19: 26 contribuciones</title></rect>
-<rect class="day l1" x="730" y="108" width="12" height="12" rx="2"><title>2026-10-20: 1 contribución</title></rect>
+<rect class="day l3" x="730" y="92" width="12" height="12" rx="2"><title>2026-10-19: 26 contribuciones</title></rect>
+<rect class="day l1" x="730" y="108" width="12" height="12" rx="2"><title>2026-10-20: 2 contribuciones</title></rect>
 <rect class="day l1" x="730" y="124" width="12" height="12" rx="2"><title>2026-10-21: 3 contribuciones</title></rect>
 <rect class="day l1" x="730" y="140" width="12" height="12" rx="2"><title>2026-10-22: 1 contribución</title></rect>
 <rect class="day l1" x="730" y="156" width="12" height="12" rx="2"><title>2026-10-23: 2 contribuciones</title></rect>
@@ -326,18 +326,18 @@ svg{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans
 <rect class="day l1" x="746" y="108" width="12" height="12" rx="2"><title>2026-10-27: 1 contribución</title></rect>
 <rect class="day l1" x="746" y="124" width="12" height="12" rx="2"><title>2026-10-28: 3 contribuciones</title></rect>
 <rect class="day l0" x="746" y="140" width="12" height="12" rx="2"><title>2026-10-29: 0 contribuciones</title></rect>
-<rect class="day l2" x="746" y="156" width="12" height="12" rx="2"><title>2026-10-30: 6 contribuciones</title></rect>
-<rect class="day l2" x="746" y="172" width="12" height="12" rx="2"><title>2026-10-31: 5 contribuciones</title></rect>
+<rect class="day l1" x="746" y="156" width="12" height="12" rx="2"><title>2026-10-30: 6 contribuciones</title></rect>
+<rect class="day l1" x="746" y="172" width="12" height="12" rx="2"><title>2026-10-31: 5 contribuciones</title></rect>
 <rect class="day l1" x="762" y="76" width="12" height="12" rx="2"><title>2026-11-01: 3 contribuciones</title></rect>
 <rect class="day l1" x="762" y="92" width="12" height="12" rx="2"><title>2026-11-02: 3 contribuciones</title></rect>
 <rect class="day l0" x="762" y="108" width="12" height="12" rx="2"><title>2026-11-03: 0 contribuciones</title></rect>
-<rect class="day l1" x="762" y="124" width="12" height="12" rx="2"><title>2026-11-04: 3 contribuciones</title></rect>
-<rect class="day l1" x="762" y="140" width="12" height="12" rx="2"><title>2026-11-05: 2 contribuciones</title></rect>
+<rect class="day l1" x="762" y="124" width="12" height="12" rx="2"><title>2026-11-04: 5 contribuciones</title></rect>
+<rect class="day l1" x="762" y="140" width="12" height="12" rx="2"><title>2026-11-05: 3 contribuciones</title></rect>
 <rect class="day l0" x="762" y="156" width="12" height="12" rx="2"><title>2026-11-06: 0 contribuciones</title></rect>
 <rect class="day l0" x="762" y="172" width="12" height="12" rx="2"><title>2026-11-07: 0 contribuciones</title></rect>
-<rect class="day l1" x="778" y="76" width="12" height="12" rx="2"><title>2026-11-08: 1 contribución</title></rect>
+<rect class="day l1" x="778" y="76" width="12" height="12" rx="2"><title>2026-11-08: 2 contribuciones</title></rect>
 <rect class="day l0" x="778" y="92" width="12" height="12" rx="2"><title>2026-11-09: 0 contribuciones</title></rect>
-<rect class="day l4" x="778" y="108" width="12" height="12" rx="2"><title>2026-11-10: 13 contribuciones</title></rect>
+<rect class="day l2" x="778" y="108" width="12" height="12" rx="2"><title>2026-11-10: 13 contribuciones</title></rect>
 <rect class="day l1" x="778" y="124" width="12" height="12" rx="2"><title>2026-11-11: 3 contribuciones</title></rect>
 <rect class="day l1" x="778" y="140" width="12" height="12" rx="2"><title>2026-11-12: 2 contribuciones</title></rect>
 <rect class="day l0" x="778" y="156" width="12" height="12" rx="2"><title>2026-11-13: 0 contribuciones</title></rect>
@@ -366,20 +366,20 @@ svg{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans
 <rect class="day l0" x="842" y="76" width="12" height="12" rx="2"><title>2026-12-06: 0 contribuciones</title></rect>
 <rect class="day l1" x="842" y="92" width="12" height="12" rx="2"><title>2026-12-07: 3 contribuciones</title></rect>
 <rect class="day l1" x="842" y="108" width="12" height="12" rx="2"><title>2026-12-08: 1 contribución</title></rect>
-<rect class="day l4" x="842" y="124" width="12" height="12" rx="2"><title>2026-12-09: 35 contribuciones</title></rect>
+<rect class="day l4" x="842" y="124" width="12" height="12" rx="2"><title>2026-12-09: 37 contribuciones</title></rect>
 <rect class="day l1" x="842" y="140" width="12" height="12" rx="2"><title>2026-12-10: 1 contribución</title></rect>
-<rect class="day l2" x="842" y="156" width="12" height="12" rx="2"><title>2026-12-11: 4 contribuciones</title></rect>
+<rect class="day l1" x="842" y="156" width="12" height="12" rx="2"><title>2026-12-11: 4 contribuciones</title></rect>
 <rect class="day l0" x="842" y="172" width="12" height="12" rx="2"><title>2026-12-12: 0 contribuciones</title></rect>
 <rect class="day l0" x="858" y="76" width="12" height="12" rx="2"><title>2026-12-13: 0 contribuciones</title></rect>
-<rect class="day l2" x="858" y="92" width="12" height="12" rx="2"><title>2026-12-14: 4 contribuciones</title></rect>
+<rect class="day l1" x="858" y="92" width="12" height="12" rx="2"><title>2026-12-14: 4 contribuciones</title></rect>
 <rect class="day l0" x="858" y="108" width="12" height="12" rx="2"><title>2026-12-15: 0 contribuciones</title></rect>
 <rect class="day l1" x="858" y="124" width="12" height="12" rx="2"><title>2026-12-16: 2 contribuciones</title></rect>
-<rect class="day l2" x="858" y="140" width="12" height="12" rx="2"><title>2026-12-17: 5 contribuciones</title></rect>
+<rect class="day l1" x="858" y="140" width="12" height="12" rx="2"><title>2026-12-17: 5 contribuciones</title></rect>
 <rect class="day l1" x="858" y="156" width="12" height="12" rx="2"><title>2026-12-18: 2 contribuciones</title></rect>
 <rect class="day l0" x="858" y="172" width="12" height="12" rx="2"><title>2026-12-19: 0 contribuciones</title></rect>
 <rect class="day l1" x="874" y="76" width="12" height="12" rx="2"><title>2026-12-20: 1 contribución</title></rect>
-<rect class="day l0" x="874" y="92" width="12" height="12" rx="2"><title>2026-12-21: 0 contribuciones</title></rect>
-<rect class="day future" x="874" y="108" width="12" height="12" rx="2"><title>2026-12-22: fecha futura</title></rect>
+<rect class="day l1" x="874" y="92" width="12" height="12" rx="2"><title>2026-12-21: 7 contribuciones</title></rect>
+<rect class="day l0" x="874" y="108" width="12" height="12" rx="2"><title>2026-12-22: 0 contribuciones</title></rect>
 <rect class="day future" x="874" y="124" width="12" height="12" rx="2"><title>2026-12-23: fecha futura</title></rect>
 <rect class="day future" x="874" y="140" width="12" height="12" rx="2"><title>2026-12-24: fecha futura</title></rect>
 <rect class="day future" x="874" y="156" width="12" height="12" rx="2"><title>2026-12-25: fecha futura</title></rect>
@@ -389,7 +389,7 @@ svg{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans
 <rect class="day future" x="890" y="108" width="12" height="12" rx="2"><title>2026-12-29: fecha futura</title></rect>
 <rect class="day future" x="890" y="124" width="12" height="12" rx="2"><title>2026-12-30: fecha futura</title></rect>
 <rect class="day future" x="890" y="140" width="12" height="12" rx="2"><title>2026-12-31: fecha futura</title></rect>
-<text class="footer" x="24" y="210">Actualizado el 21 dic 2026</text>
+<text class="footer" x="24" y="210">Actualizado el 22 dic 2026</text>
 <text class="label" x="728" y="210">Menos</text>
 <rect class="day l0" x="768" y="200" width="12" height="12" rx="2"/>
 <rect class="day l1" x="784" y="200" width="12" height="12" rx="2"/>
